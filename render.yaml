@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: soul-battle-creator
+    runtime: static
+    buildCommand: python build_web.py
+    staticPublishPath: ./build/web
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
