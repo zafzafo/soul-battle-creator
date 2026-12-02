@@ -39,3 +39,6 @@ A comprehensive bullet-hell fight creation engine inspired by Undertale.
 - `attacks/`: Contains all attack types (Bone, GasterBlaster, GravityChange).
 - `saves/`: Directory for JSON files containing fight data.
 - `assets/`: Directory for graphics and sounds.
+
+-## Tips
+blue attacks: dont move. white attacks: dont touch it at all. orange attacks: move while touching it. red hearts: move freely. blue heart: gravity up, left down or right.
